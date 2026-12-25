@@ -404,7 +404,7 @@ __metadata:
   resolution: "@nsheaps/gm-github-actions-grafana-jump@workspace:packages/github-actions-grafana-jump"
   dependencies:
     "@types/greasemonkey": "npm:~4.0.7"
-    "@types/node": "npm:~26.6.7"
+    "@types/node": "npm:~26.6.10"
   languageName: unknown
   linkType: soft
 
@@ -825,7 +825,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:~26.6.7":
+"@types/node@npm:~26.6.10":
   version: 26.6.12
   resolution: "@types/node@npm:26.6.12"
   dependencies:
@@ -1757,7 +1757,7 @@ __metadata:
   resolution: "greasemonkey-scripts@workspace:."
   dependencies:
     "@release-it/conventional-changelog": "npm:^12.0.2"
-    nx: "npm:~24.0.6"
+    nx: "npm:~24.0.7"
     oxlint: "npm:~1.95.0"
     release-it: "npm:^21.1.3"
     typescript: "npm:~7.0.2"
@@ -2131,7 +2131,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nx@npm:~24.0.6":
+"nx@npm:~24.0.7":
   version: 24.0.7
   resolution: "nx@npm:24.0.7"
   dependencies:
